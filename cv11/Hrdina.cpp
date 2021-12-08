@@ -52,7 +52,7 @@ void Hrdina::provedAkciSLektvarem() {
     std::cout << "Jakou akci chces s lektvarem provest?" << std::endl;
     for (int i = 0; i < m_prikazy.size(); i++){
         std::cout << "[" << i << "]" << " ";
-        m_prikazy.at(i)->getPopis();
+        std::cout << m_prikazy.at(i)->getPopis() << std::endl;
     }
 
     ///zjisti odpoved

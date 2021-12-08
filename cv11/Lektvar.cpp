@@ -10,7 +10,7 @@ Lektvar::Lektvar(std::string popis, int bonus) {
 }
 
 void Lektvar::printInfo() {
-    std::cout << "Popis:" << m_popis << ", bonus:" << m_bonus << std::endl;
+    std::cout << m_popis << ", bonus:" << m_bonus << std::endl;
 }
 
 int Lektvar::getBonus() {

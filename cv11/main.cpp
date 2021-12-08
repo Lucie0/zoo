@@ -15,10 +15,9 @@ int main() {
     artus->seberLektvar(obrana);
     artus->vypisLektvary();
     artus->naucSePrikaz(new PrikazVypijVse());
+    artus->naucSePrikaz(new PrikazVypijPulku());
 
     artus->provedAkciSLektvarem();
 
-
-    std::cout << "Hello, World!" << std::endl;
     return 0;
 }
